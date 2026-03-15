@@ -1,0 +1,24 @@
+{
+  "name": "remotion-creative-generator",
+  "version": "1.0.0",
+  "description": "Gerador de criativos em vídeo com Remotion e Claude Code",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render",
+    "render": "remotion render src/index.ts",
+    "render:all": "node scripts/batch-render.js",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.0",
+    "remotion": "4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "typescript": "^5.0.0"
+  },
+  "remotion": {
+    "entryPoint": "src/index.ts"
+  }
+}
